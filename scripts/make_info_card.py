@@ -13,11 +13,14 @@ from pathlib import Path
 USER = "DavidSM27"
 HOST = "github"
 ROWS = [
-    ("Now", "Tu puesto actual @ Tu empresa"),
-    ("Prev", "Tu puesto anterior @ Otra empresa"),
-    ("Stack", "Python, JavaScript, SQL, Git, Docker"),
-    ("Highlights", "Un proyecto o logro que quieras destacar; otro mas aqui"),
-    ("Location", "Madrid, Espana"),
+    ("Estudio", "Matemáticas e Ing. de Software (U-tad)"),
+    ("Mención", "Ciencia de Datos e Inteligencia Artificial"),
+    ("Busco", "Primer empleo o prácticas: data science, machine learning, backend"),
+    ("Lenguajes", "Python, SQL, JavaScript, TypeScript"),
+    ("Backend", "FastAPI, Docker, Kubernetes"),
+    ("Datos", "MongoDB, Redis, Neo4j"),
+    ("Proyectos", "KAIROS: seguridad en parques eólicos; KidsGo: transporte escolar compartido"),
+    ("Ubicación", "Madrid, España"),
 ]
 # ----------------------------------------------------
 
